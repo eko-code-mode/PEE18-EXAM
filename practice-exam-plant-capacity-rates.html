@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e3a5f" />
+  <title>PEE 18 — Plant Technology, Capacity &amp; Rates Design (Practice Exam)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .key-enum-answers { font-size: 0.9rem; line-height: 1.5; }
+    .key-enum-answers p { margin: 0.5rem 0 0; }
+    .key-enum-answers p:first-child { margin-top: 0; }
+    .answer-key-content table { margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header class="exam-header">
+    <div class="header-inner">
+      <p class="course-code">PEE 18</p>
+      <p class="subtitle">Determining Plant Technology, Plant Capacity &amp; Rates Design</p>
+      <h1 class="exam-title">Practice Examination</h1>
+      <p class="instructions-lead">
+        <strong>Part I:</strong> Multiple choice (40 items).
+        <strong>Part II:</strong> Identification (20 items) — term, formula, or concept.
+        <strong>Part III:</strong> Enumeration (5 prompts, up to 5 answers each) — self-check against the answer key; not auto-graded on submit.
+      </p>
+    </div>
+  </header>
+
+  <main class="exam-main">
+    <section class="student-block" aria-labelledby="student-info-heading">
+      <h2 id="student-info-heading" class="section-label">Examinee Information</h2>
+      <div class="student-grid">
+        <label class="field">
+          <span>Name:</span>
+          <input type="text" name="student_name" id="student_name" autocomplete="name" />
+        </label>
+        <label class="field">
+          <span>Section / Student No.:</span>
+          <input type="text" name="student_id" id="student_id" autocomplete="off" />
+        </label>
+        <label class="field">
+          <span>Date:</span>
+          <input type="date" name="exam_date" id="exam_date" />
+        </label>
+      </div>
+    </section>
+
+    <form id="exam-form" novalidate>
+      <section class="exam-part" aria-labelledby="part1-heading">
+        <h2 id="part1-heading" class="part-title">Part I: Multiple Choice <span class="enum-count">(40 items)</span></h2>
+        <p class="part-direction">Choose the letter of the best answer.</p>
+        <div id="mc-container" class="questions"></div>
+      </section>
+
+      <section class="exam-part" aria-labelledby="part2-heading">
+        <h2 id="part2-heading" class="part-title">Part II: Identification <span class="enum-count">(20 items)</span></h2>
+        <p class="part-direction">Write the correct term, formula, or concept being described.</p>
+        <div id="id-container" class="questions identification"></div>
+      </section>
+
+      <section class="exam-part" aria-labelledby="part3-heading">
+        <h2 id="part3-heading" class="part-title">Part III: Enumeration <span class="enum-count">(5 items)</span></h2>
+        <p class="part-direction">List the required items completely and correctly (maximum 5 answers each where applicable).</p>
+        <div id="enum-container" class="questions enumeration-inputs"></div>
+      </section>
+
+      <div class="actions">
+        <button type="submit" class="btn btn-primary">Submit Examination</button>
+        <button type="button" class="btn btn-secondary" id="btn-reset">Clear All Responses</button>
+        <button type="button" class="btn btn-outline" id="btn-print">Print / Save as PDF</button>
+      </div>
+    </form>
+
+    <section id="results-panel" class="results-panel hidden" aria-live="polite">
+      <h2 class="part-title">Examination Summary</h2>
+      <p id="results-summary" class="results-summary"></p>
+      <div id="results-detail" class="results-detail"></div>
+    </section>
+
+    <section class="answer-key-section" aria-labelledby="key-heading">
+      <h2 id="key-heading" class="section-label">Answer Key</h2>
+      <p class="key-note">Part I and II are graded on submit. Part III — compare your lists with the key below.</p>
+      <button type="button" class="btn btn-outline" id="btn-toggle-key">Show Answer Key</button>
+      <div id="answer-key-content" class="answer-key-content hidden"></div>
+    </section>
+  </main>
+
+  <footer class="exam-footer">
+    <p>
+      <a href="index.html">Fundamentals</a>
+      &middot; <a href="practice-exam-comprehensive-demographics.html">Comprehensive</a>
+      &middot; <a href="practice-exam-types-power-plants.html">Types of power plants</a>
+    </p>
+  </footer>
+
+  <script src="exam-pee18-plant-capacity.js"></script>
+</body>
+</html>
